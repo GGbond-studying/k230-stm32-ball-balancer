@@ -1,0 +1,4 @@
+* -text
+*.png binary
+STM32/Drivers/** linguist-vendored
+STM32/MDK-ARM/RTE/** linguist-generated
